@@ -27,7 +27,7 @@
 
 ### 📈 GitHub Stats
 ![Abhishek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhikashyap&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abhikashyap&layout=compact&theme=radical)
+<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abhikashyap&layout=compact&theme=radical) -->
 
 ---
 
